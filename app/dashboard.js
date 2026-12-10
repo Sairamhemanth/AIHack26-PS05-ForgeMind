@@ -728,7 +728,7 @@ function render() {
   shell();
   document.title = "Inventrix · " + pages[p][0];
   const content = p === "technology" || p === "presentation"
-    ? intro(pages[p][0], p === "technology" ? "How Inventrix turns daily demand into a store order, and how to give it better inputs." : '<strong class="judge-statement">presentation is important tell fast what you know,first telling judges like telling to kids with examples if need change according to judges ,understand what there need</strong>') + guidePage(p === "presentation")
+    ? intro(pages[p][0], p === "technology" ? "How Inventrix turns daily demand into a store order, and how to give it better inputs." : '<strong class="judge-statement">presentation is important tell fast what you know,first telling judges like telling to kids with examples if need change according to judges ,understand what there need</strong> <strong class="judge-statement">team work give all tasks to all team members</strong>') + guidePage(p === "presentation")
     : ["calendar", "reports", "pricing", "assistant"].includes(p)
     ? retailPage(p)
     : p === "overview"
