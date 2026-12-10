@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw/
+results/
+.DS_Store
+
+# Locally served download copies
+app/downloads/
