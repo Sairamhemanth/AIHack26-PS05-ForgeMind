@@ -1,0 +1,128 @@
+{
+  "train_seconds": 0.11363249299995459,
+  "training_rows": 10833,
+  "calibration_rows": 1301,
+  "train_start": "2025-01-01",
+  "train_end": "2026-04-09",
+  "calibration_start": "2026-04-10",
+  "calibration_end": "2026-06-04",
+  "test_start": "2026-06-05",
+  "test_end": "2026-09-02",
+  "missing_test_rows": 69,
+  "cpu": "x86_64",
+  "python": "3.12.14",
+  "sklearn": "1.6.1",
+  "overall": {
+    "forecast": 0.16783003765207366,
+    "naive": 0.43456223890625456,
+    "skill": 0.6137951652806202,
+    "coverage": 0.9055775142731665,
+    "rows": 2277
+  },
+  "cold_start": {
+    "forecast": 0.1765892438316172,
+    "naive": 0.3587134886773876,
+    "skill": 0.5077150723193617,
+    "coverage": 0.8839779005524862,
+    "rows": 181
+  },
+  "segments": [
+    {
+      "store": "K01",
+      "category": "Beverages",
+      "forecast": 0.14250949504304838,
+      "naive": 0.4366797341060167,
+      "skill": 0.6736521438651191,
+      "coverage": 0.8940677966101694,
+      "rows": 236
+    },
+    {
+      "store": "K01",
+      "category": "Home Care",
+      "forecast": 0.18423579757254172,
+      "naive": 0.4064225515838419,
+      "skill": 0.5466890386506142,
+      "coverage": 0.8726591760299626,
+      "rows": 267
+    },
+    {
+      "store": "K01",
+      "category": "Pantry",
+      "forecast": 0.15758642061845599,
+      "naive": 0.3894702419882276,
+      "skill": 0.5953826412668024,
+      "coverage": 0.8969465648854962,
+      "rows": 262
+    },
+    {
+      "store": "K02",
+      "category": "Beverages",
+      "forecast": 0.1525756847841515,
+      "naive": 0.48223670380491906,
+      "skill": 0.6836083118926728,
+      "coverage": 0.9319148936170213,
+      "rows": 235
+    },
+    {
+      "store": "K02",
+      "category": "Home Care",
+      "forecast": 0.1890657972867663,
+      "naive": 0.45863570391872277,
+      "skill": 0.5877647647766393,
+      "coverage": 0.8875968992248062,
+      "rows": 258
+    },
+    {
+      "store": "K02",
+      "category": "Pantry",
+      "forecast": 0.16807571913558275,
+      "naive": 0.3895410885805763,
+      "skill": 0.568528907314956,
+      "coverage": 0.9042145593869731,
+      "rows": 261
+    },
+    {
+      "store": "K03",
+      "category": "Beverages",
+      "forecast": 0.17595684019784658,
+      "naive": 0.5219758332226796,
+      "skill": 0.6629023242101291,
+      "coverage": 0.9227467811158798,
+      "rows": 233
+    },
+    {
+      "store": "K03",
+      "category": "Home Care",
+      "forecast": 0.2128366511399729,
+      "naive": 0.43779904306220097,
+      "skill": 0.5138485236256356,
+      "coverage": 0.8897338403041825,
+      "rows": 263
+    },
+    {
+      "store": "K03",
+      "category": "Pantry",
+      "forecast": 0.1738548123999681,
+      "naive": 0.3781763826606876,
+      "skill": 0.5402811482388195,
+      "coverage": 0.9541984732824428,
+      "rows": 262
+    }
+  ],
+  "simulation": {
+    "forecast": {
+      "stockout_days": 110,
+      "lost_units": 1080,
+      "holding_cost": 20281.716,
+      "fill_rate": 0.984686281460475
+    },
+    "naive": {
+      "stockout_days": 153,
+      "lost_units": 3639,
+      "holding_cost": 51072.956,
+      "fill_rate": 0.9484012761432117
+    },
+    "stockout_reduction": 0.28104575163398693
+  },
+  "pipeline_seconds": 3.2986078480000174
+}
